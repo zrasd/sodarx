@@ -1,0 +1,9 @@
+Sample Data License
+
+The file `0802.sdr` is included in this repository solely for testing and
+demonstrating the sodarx software.
+
+Permission is granted only to use this file with sodarx for testing,
+documentation, and automated validation. It may not be redistributed,
+republished, or used for any other purpose. This data file is not covered by
+the MIT license that applies to the sodarx source code.
